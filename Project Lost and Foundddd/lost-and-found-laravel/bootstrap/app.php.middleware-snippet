@@ -1,0 +1,6 @@
+// Tambahkan alias berikut ke dalam ->withMiddleware(function (Middleware $middleware) { ... })
+// pada bootstrap/app.php (Laravel 11/12):
+$middleware->alias([
+    'admin.auth' => \App\Http\Middleware\AdminAuth::class,
+    'guest.admin' => \App\Http\Middleware\RedirectIfAdminAuthenticated::class,
+]);
